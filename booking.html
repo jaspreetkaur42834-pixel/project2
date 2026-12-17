@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Glow & Grace Beauty Parlour - ब्यूटी, स्किन केयर और मेकअप सेवाएं">
+<title>अपॉइंटमेंट बुकिंग | Glow & Grace Beauty Parlour</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="topbar">आपकी खूबसूरती, हमारा जुनून • अपॉइंटमेंट के लिए कॉल करें: +91 98765 43210</div>
+<header>
+ <div class="container nav-wrap">
+  <a class="brand" href="index.html">Glow & Grace<small>Beauty Parlour</small></a>
+  <button class="menu-toggle" aria-label="मेन्यू खोलें" onclick="toggleMenu()">☰</button>
+  <nav id="mainNav">
+   <a href="index.html">होम</a><a href="about.html">हमारे बारे में</a>
+   <a href="services.html">सेवाएं</a><a href="gallery.html">गैलरी</a>
+   <a href="booking.html">बुकिंग</a><a href="contact.html">संपर्क</a>
+  </nav>
+ </div>
+</header>
+
+<main><section class="page-banner"><div class="container"><div class="eyebrow">अपने लिए समय निकालें</div><h1>अपॉइंटमेंट बुक करें</h1><p>नीचे दी गई जानकारी भरकर अपनी बुकिंग रिक्वेस्ट भेजें</p></div></section>
+<section class="section soft-bg"><div class="container"><form class="form-box" id="bookingForm">
+<div class="form-grid"><div class="field"><label for="name">पूरा नाम</label><input id="name" name="name" required placeholder="अपना नाम लिखें"></div>
+<div class="field"><label for="phone">मोबाइल नंबर</label><input id="phone" name="phone" type="tel" pattern="[0-9]{10}" required placeholder="10 अंकों का नंबर"></div>
+<div class="field"><label for="service">सेवा चुनें</label><select id="service" name="service" required><option value="">सेवा चुनें</option><option>हेयर कटिंग एवं स्टाइलिंग</option><option>फेशियल</option><option>ब्राइडल एवं पार्टी मेकअप</option><option>मैनिक्योर</option><option>पेडीक्योर</option><option>हेयर स्पा</option></select></div>
+<div class="field"><label for="date">पसंदीदा तारीख</label><input id="date" name="date" type="date" required></div>
+<div class="field"><label for="time">पसंदीदा समय</label><select id="time" name="time" required><option value="">समय चुनें</option><option>सुबह 10:00</option><option>दोपहर 12:00</option><option>दोपहर 2:00</option><option>शाम 4:00</option><option>शाम 6:00</option></select></div>
+<div class="field"><label for="notes">अतिरिक्त जानकारी (वैकल्पिक)</label><input id="notes" name="notes" placeholder="अपनी जरूरत बताएं"></div></div>
+<button class="btn" type="submit">बुकिंग रिक्वेस्ट भेजें</button>
+<p class="notice">यह शैक्षणिक डेमो फॉर्म है। यह रिक्वेस्ट अभी किसी सर्वर पर सेव नहीं होती।</p>
+<div id="bookingMessage" aria-live="polite"></div>
+</form></div></section></main>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div><h3>Glow & Grace</h3><p>आपकी सुंदरता को निखारने के लिए एक खूबसूरत और आरामदायक अनुभव।</p></div>
+   <div><h3>त्वरित लिंक</h3><a href="index.html">होम</a><a href="services.html">हमारी सेवाएं</a><a href="booking.html">अपॉइंटमेंट</a></div>
+   <div><h3>संपर्क</h3><p>+91 98765 43210</p><p>glowgrace@example.com</p><p>अपना पता यहां लिखें</p></div>
+  </div>
+  <div class="copyright">© <span class="year"></span> Glow & Grace Beauty Parlour • सर्वाधिकार सुरक्षित</div>
+ </div>
+</footer>
+<script src="js/script.js"></script>
+</body></html>
